@@ -188,7 +188,11 @@ st.warning(
 
 st.markdown("---")
 
-st.write(
-    "Developed by Varad Arsude | IIIT Raichur | TensorFlow + MobileNetV2"
-)
+st.markdown("---")
 
+st.markdown(
+    """
+    **Developed by Varad Arsude**  
+    IIIT Raichur | TensorFlow | MobileNetV2 | Streamlit
+    """
+)
