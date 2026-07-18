@@ -1,115 +1,174 @@
 # 🐍 AI Snake Species & Safety Assistant
 
-An AI-powered web application that identifies snake species from images and provides safety information including venomous status, danger level, habitat details, and first-aid guidance.
+An AI-powered web application that identifies snake species from images and provides essential safety information, including venomous status, danger level, habitat details, and first-aid guidance.
+
+Built using **TensorFlow**, **MobileNetV2 Transfer Learning**, and **Streamlit**, this project aims to demonstrate how deep learning can assist in wildlife identification and improve public awareness about snake safety.
 
 ---
 
-## 🚀 Features
+# 🚀 Features
 
-- Classifies **80 Snake Species**
-- Built using **MobileNetV2 Transfer Learning**
-- Real-time image upload and prediction
-- Confidence score with progress bar
-- Top-5 prediction results
-- Venomous / Non-Venomous identification
-- Danger level assessment
-- Habitat information
-- First-aid guidance
-- Medical safety disclaimer
-- Interactive Streamlit web interface
-
----
-
-## 📊 Dataset
-
-- Snake Species Image Dataset
-- 80 Classes
-- 53,823+ Training Images
+* 🐍 Classifies **80 Snake Species**
+* 🧠 Built using **MobileNetV2 Transfer Learning**
+* 📷 Real-time image upload and prediction
+* 📊 Prediction confidence score with progress bar
+* 🔝 Displays Top-5 predicted snake species
+* ☠️ Identifies Venomous / Non-Venomous snakes
+* ⚠️ Provides danger level assessment
+* 🌍 Displays habitat information
+* 🩹 Provides basic first-aid guidance
+* 💻 Interactive Streamlit web application
+* 📱 Clean and user-friendly interface
 
 ---
 
-## 🧠 Model Details
+# 📊 Dataset
 
-### MobileNetV2 Transfer Learning
+* **Dataset Name:** Slithering Serpents Image Classification Dataset
+* **Classes:** 80 Snake Species
+* **Training Images:** 53,823+
+* **Input Image Size:** 224 × 224 × 3
 
-- Input Size: 224 × 224 × 3
-- Framework: TensorFlow / Keras
-- Fine-Tuned on Snake Species Dataset
-
-### Performance
-
-| Metric | Value |
-|----------|----------|
-| Validation Accuracy | 68.6% |
-| Test Accuracy | 61.0% |
+> **Note:** The dataset is **not included** in this repository due to GitHub's file size limitations. Please download the dataset separately before training the model.
 
 ---
 
-## 🖼️ Application Screenshots
+# 🧠 Model Details
 
-### Home Page
-
-![Home Page](assets/home_page.png)
-
-### Prediction Example
-
-![Prediction Page](assets/prediction_page.png)
-
----
-
-## 🛠️ Tech Stack
-
-- Python
-- TensorFlow
-- Keras
-- MobileNetV2
-- NumPy
-- Pandas
-- Pillow
-- Streamlit
+| Parameter       | Value              |
+| --------------- | ------------------ |
+| Model           | MobileNetV2        |
+| Learning Method | Transfer Learning  |
+| Framework       | TensorFlow / Keras |
+| Input Size      | 224 × 224 × 3      |
+| Output          | 80 Snake Species   |
 
 ---
 
-## 📂 Project Structure
+# 📈 Model Performance
 
-```text
-Snake-Identifier
-│
-├── assets
-│   ├── home_page.png
-│   └── prediction_page.png
-│
-├── datasets
-├── models
-├── src
-│   ├── app.py
-│   ├── mobilenet_train.py
-│   ├── mobilenet_finetune.py
-│   └── predict.py
-│
-├── requirements.txt
-└── README.md
-```
+| Metric              |     Score |
+| ------------------- | --------: |
+| Validation Accuracy | **68.6%** |
+| Test Accuracy       | **61.0%** |
 
-## ▶️ Run Locally
+---
+
+# 🖼️ Application Screenshots
+
+## Home Page
+
+*(Add your Home Page screenshot here)*
+
+---
+
+## Prediction Page
+
+*(Add your Prediction Page screenshot here)*
+
+---
+
+# 🛠️ Tech Stack
+
+* Python
+* TensorFlow
+* Keras
+* MobileNetV2
+* Streamlit
+* NumPy
+* Pandas
+* Pillow
+* Matplotlib
+* OpenCV
+
+---
+
+# ⚙️ Installation
+
+## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/varadsa2005/snake-species-classifier.git
+git clone https://github.com/varadsa2005/Snake-Identifier.git
+cd Snake-Identifier
+```
 
-cd snake-species-classifier
+## 2. Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
-streamlit run src/app.py
+## 3. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The application will open automatically in your browser.
+
+---
+
+# 📂 Project Structure
+
+```
+Snake-Identifier/
+│
+├── app.py
+├── train.py
+├── requirements.txt
+├── README.md
+├── model/
+├── utils/
+├── assets/
+└── screenshots/
 ```
 
 ---
 
-## 👨‍💻 Author
+# 🎯 Project Motivation
 
-**Varad Arsude**
+Snake bites remain a significant public health concern in many parts of the world. Correctly identifying a snake species can help improve awareness and support timely medical decisions.
 
-AI & Data Science  
-IIIT Raichur
+This project leverages Deep Learning and Computer Vision to classify snake species from images while providing useful educational information such as venomous status, habitat, danger level, and recommended first-aid measures.
 
 ---
+
+# 🔮 Future Improvements
+
+* Improve classification accuracy using EfficientNet or ConvNeXt
+* Increase dataset diversity for better generalization
+* Deploy the application online for public use
+* Develop an Android application
+* Add multilingual support
+* Integrate nearby hospital recommendations
+* Improve prediction speed and user experience
+
+---
+
+# ⚠️ Disclaimer
+
+This project is developed **for educational and research purposes only**.
+
+The predictions generated by this application should **not** be considered professional medical advice.
+
+In the event of a snake bite, always seek immediate medical attention from qualified healthcare professionals.
+
+---
+
+# 👨‍💻 Author
+
+**Varad Sanjay Arsude**
+
+B.Tech in Artificial Intelligence & Data Science
+
+IIIT Raichur
+
+GitHub: https://github.com/varadsa2005
+
+---
+
+# ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
+
+Your support is greatly appreciated!
